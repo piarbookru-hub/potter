@@ -3,7 +3,7 @@
 // Токен сюда не записывать: он вводится в интерфейсе и хранится только в сессии.
 const CMS_CONFIG = Object.freeze({
     owner: 'piarbookru-hub',
-    repo: 'piarbook',
+    repo: 'potter',
     branch: 'main',
     projectName: 'Визуальный редактор',
     // Рабочий режим разработки: выполнять JavaScript доверенного сайта в превью.
