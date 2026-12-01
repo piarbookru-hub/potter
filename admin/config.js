@@ -3,7 +3,7 @@
 // Токен сюда не записывать: он вводится в интерфейсе и хранится только в сессии.
 const CMS_CONFIG = Object.freeze({
     owner: 'piarbookru-hub',
-    repo: 'potter',
+    repo: 'piarbook',
     branch: 'main',
     projectName: 'Визуальный редактор',
     // Рабочий режим разработки: выполнять JavaScript доверенного сайта в превью.
@@ -11,7 +11,7 @@ const CMS_CONFIG = Object.freeze({
     // Не открывайте недоверенные проекты с активным токеном.
     previewScripts: true,
     extraEditableSelectors: [],
-    imageWrappers: [],
+    imageWrappers: ['.vessel', '.img-ph'],
     // Исключения из автоматической разметки. Также работает data-cms-ignore.
     ignoredSelectors: [],
     allowedDocumentExtensions: ['pdf', 'txt', 'csv', 'doc', 'docx', 'xls', 'xlsx', 'ppt', 'pptx', 'zip']
